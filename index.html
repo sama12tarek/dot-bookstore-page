@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover your next favorite book at Dot Bookstore. Explore our curated collection of fiction, classics, and more.">
+
+    <meta name="theme-color" content="#f8f5ef">
+
+    <title>Dot Bookstore | Discover Your Next Story</title>
+
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a class="logo" href="#">dot<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#notify">Notify Me</a></li>
+            </ul>
+
+            <a class="nav-button" href="#books">Explore Books</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="eyebrow">WELCOME TO DOT BOOKSTORE</span>
+
+                    <h1>
+                        Every book is a new
+                        <span>adventure.</span>
+                    </h1>
+
+                    <p>
+                        Discover stories that inspire, knowledge that
+                        empowers, and books that stay with you forever.
+                    </p>
+
+                    <a class="primary-button" href="#books">
+                        Explore Collection →
+                    </a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800&q=75" alt="A cozy bookstore filled with bookshelves">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section class="books-section section-padding" id="books">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">OUR COLLECTION</span>
+                        <h2>Find your next favorite</h2>
+                    </div>
+
+                    <p>
+                        Carefully selected books for curious minds
+                        and passionate readers.
+                    </p>
+                </div>
+
+                <!-- Search and Filter -->
+                <div class="catalogue-controls">
+
+                    <input id="searchInput" type="search" aria-label="Search books" placeholder="Search by book title or author...">
+
+                    <select id="categoryFilter" aria-label="Filter by category">
+                        <option value="all">All Categories</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="classic">Classics</option>
+                        <option value="self-help">Self Development</option>
+                    </select>
+
+                </div>
+
+                <!-- Books Grid -->
+                <div class="books-grid" id="booksGrid">
+
+                    <article class="book-card" data-category="fiction">
+                        <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg" alt="The Great Gatsby book cover" loading="lazy">
+
+                        <div class="book-info">
+                            <span class="category">Fiction</span>
+                            <h3>The Great Gatsby</h3>
+                            <p>F. Scott Fitzgerald</p>
+                            <div class="book-bottom">
+                                <strong>$15.00</strong>
+                                <button class="notify-button" data-book="The Great Gatsby">
+                                    Notify Me
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="classic">
+                        <img src="https://covers.openlibrary.org/b/id/10523338-L.jpg" alt="Pride and Prejudice book cover" loading="lazy">
+
+                        <div class="book-info">
+                            <span class="category">Classics</span>
+                            <h3>Pride and Prejudice</h3>
+                            <p>Jane Austen</p>
+                            <div class="book-bottom">
+                                <strong>$18.00</strong>
+                                <button class="notify-button" data-book="Pride and Prejudice">
+                                    Notify Me
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="self-help">
+                        <img src="https://covers.openlibrary.org/b/id/8231996-L.jpg" alt="Atomic Habits book cover" loading="lazy">
+
+                        <div class="book-info">
+                            <span class="category">Self Development</span>
+                            <h3>Atomic Habits</h3>
+                            <p>James Clear</p>
+                            <div class="book-bottom">
+                                <strong>$22.00</strong>
+                                <button class="notify-button" data-book="Atomic Habits">
+                                    Notify Me
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="fiction">
+                        <img src="https://covers.openlibrary.org/b/id/8228691-L.jpg" alt="The Alchemist book cover" loading="lazy">
+
+                        <div class="book-info">
+                            <span class="category">Fiction</span>
+                            <h3>The Alchemist</h3>
+                            <p>Paulo Coelho</p>
+                            <div class="book-bottom">
+                                <strong>$17.00</strong>
+                                <button class="notify-button" data-book="The Alchemist">
+                                    Notify Me
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="empty-message" id="emptyMessage" hidden>
+                    No books found. Try another search.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="container about-content">
+
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=800&q=75" alt="Open book on a wooden table" loading="lazy">
+                </div>
+
+                <div class="about-text">
+                    <span class="eyebrow">OUR STORY</span>
+
+                    <h2>A little place for big imaginations.</h2>
+
+                    <p>
+                        At Dot Bookstore, we believe every story has
+                        the power to change the way we see the world.
+                    </p>
+
+                    <p>
+                        Our mission is to connect readers with books
+                        they will love, remember, and share.
+                    </p>
+
+                    <a class="text-link" href="#books">
+                        Discover our collection →
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Notify Me Section -->
+        <section class="notify-section section-padding" id="notify">
+
+            <div class="container notify-content">
+
+                <span class="eyebrow">STAY IN THE LOOP</span>
+
+                <h2>Your favorite book is worth waiting for.</h2>
+
+                <p>
+                    Tell us which book you're looking for, and we'll
+                    let you know when it becomes available.
+                </p>
+
+                <form class="notify-form" id="notifyForm">
+
+                    <input id="customerName" type="text" placeholder="Your name" required minlength="2">
+
+                    <input id="customerEmail" type="email" placeholder="Your email address" required>
+
+                    <select id="selectedBook" required>
+                        <option value="">Choose a book</option>
+                        <option value="The Great Gatsby">The Great Gatsby</option>
+                        <option value="Pride and Prejudice">Pride and Prejudice</option>
+                        <option value="Atomic Habits">Atomic Habits</option>
+                        <option value="The Alchemist">The Alchemist</option>
+                    </select>
+
+                    <button class="primary-button" type="submit">
+                        Notify Me
+                    </button>
+
+                </form>
+
+                <p class="form-message" id="formMessage" role="status"></p>
+
+                <small>
+                    This is a demo form. Your information is not stored
+                    or sent to a server.
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a class="logo" href="#">dot<span>.</span></a>
+
+            <p>Stories worth discovering. © 2027 Dot Bookstore.</p>
+
+            <a href="#home">Back to top ↑</a>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
